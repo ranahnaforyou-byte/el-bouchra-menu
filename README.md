@@ -1,6 +1,6 @@
 # Restaurant El Bouchra — QR menu (demo)
 
-Static mobile menu. No server, no build step. **Not deployed yet.**
+Static mobile menu. No server, no build step. **Live:** https://ranahnaforyou-byte.github.io/el-bouchra-menu/
 
 ## Files
 - `index.html` — page shell (no dishes in it)
