@@ -29,7 +29,7 @@ In `data/menu.js`:
 The design files normally do not change when dishes are added.
 
 ## Publish (later)
-Upload this whole folder to any static host (GitHub Pages, Netlify, Vercel). After the final HTTPS URL is live and verified, generate the QR code for that URL. Menu changes later do not need a new QR as long as the URL stays the same.
+Live on GitHub Pages: https://ranahnaforyou-byte.github.io/el-bouchra-menu/ (every push to `main` republishes it in about a minute). QR code: `assets/el-bouchra-menu-qr.png`. After the final HTTPS URL is live and verified, generate the QR code for that URL. Menu changes later do not need a new QR as long as the URL stays the same.
 
 ## Still to confirm with the owner
 - Crossed-out warm starter between Duo Bourek and Omelette Fromage (looks like "Brik Tunisien", ~400 DA): keep or remove? Currently hidden.
